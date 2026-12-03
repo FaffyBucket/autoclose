@@ -2,13 +2,14 @@
 ************************************************************************************************
 * autoclose						                                                               *
 *                                                                                              *
-* Version:              42.01                                                                  *
+* Version:              42.02                                                                  *
 * AutoHotkey Version:   2.0                                                                    *
 * Language:       		English                                                                *
 * Platform:       		Windows 10, 11                                                         *
-* Author:         		matthiew                                                               *
+* Author:         		FaffyBucket                                                            *
 *                                                                                              *
-* Script Function: Searches for a specific window and does something when it finds it.         *
+* Script Function:																			   *
+* Some automations to deal with annoying pop-ups in Windows.								   *
 ************************************************************************************************
 */
 
@@ -120,6 +121,7 @@ autoclose Known Issues:
 
 
 autoclose Version History:
+42.02 - Updated README.md.
 42.01 - Fixed a typo.
 42.00 - Disabled Fn Numlock section.
 	  - Created Crash Report section, though it doesn't do anything at the moment.
