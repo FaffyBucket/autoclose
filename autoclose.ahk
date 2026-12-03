@@ -2,7 +2,7 @@
 ************************************************************************************************
 * autoclose						                                                               *
 *                                                                                              *
-* Version:              42.00                                                                  *
+* Version:              42.01                                                                  *
 * AutoHotkey Version:   2.0                                                                    *
 * Language:       		English                                                                *
 * Platform:       		Windows 10, 11                                                         *
@@ -47,7 +47,7 @@ Main()
 	{
 		Send "{Up}{Enter}"
 	}
-		
+
 
 
 
@@ -120,6 +120,7 @@ autoclose Known Issues:
 
 
 autoclose Version History:
+42.01 - Fixed a typo.
 42.00 - Disabled Fn Numlock section.
 	  - Created Crash Report section, though it doesn't do anything at the moment.
 41.04 - Rewrote Fn Numlock section. Keyboard detection had too many faults, so now doing dock detection.
